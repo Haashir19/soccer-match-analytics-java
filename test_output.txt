@@ -1,0 +1,46 @@
+=== Match Summary ===
+Concordia FC 2 - 1 Polytech SC
+
+Home team stats:
+Team: Concordia FC, Players: 3
+Player, G, A, Shots(SOT), Pass%(comp/att), Cards(Y/R)
+Ali Khan, 1, 1, 1(1), 50.0%(1/2), 0/0
+Amir Syed, 1, 1, 0(0), 100.0%(1/1), 0/0
+Hassan Noor, 0, 0, 1(0), 100.0%(1/1), 0/0
+
+Away team stats:
+Team: Polytech SC, Players: 3
+Player, G, A, Shots(SOT), Pass%(comp/att), Cards(Y/R)
+Marco Ruiz, 0, 1, 1(0), 50.0%(1/2), 0/0
+Luca Costa, 0, 0, 0(0), 0.0%(0/0), 1/0
+Diego Mena, 1, 0, 1(1), 100.0%(1/1), 0/0
+
+=== Leaderboards ===
+
+Top scorers:
+Concordia FC/Amir Syed - 1 goals
+Polytech SC/Diego Mena - 1 goals
+Concordia FC/Ali Khan - 1 goals
+Polytech SC/Luca Costa - 0 goals
+Polytech SC/Marco Ruiz - 0 goals
+
+Top assists:
+Concordia FC/Amir Syed - 1 assists
+Polytech SC/Marco Ruiz - 1 assists
+Concordia FC/Ali Khan - 1 assists
+Polytech SC/Luca Costa - 0 assists
+Polytech SC/Diego Mena - 0 assists
+
+Best shot accuracy:
+Polytech SC/Diego Mena - 100.0%
+Concordia FC/Ali Khan - 100.0%
+Concordia FC/Amir Syed - 0.0%
+Polytech SC/Luca Costa - 0.0%
+Polytech SC/Marco Ruiz - 0.0%
+
+Best pass accuracy:
+Concordia FC/Amir Syed - 100.0%
+Polytech SC/Diego Mena - 100.0%
+Concordia FC/Hassan Noor - 100.0%
+Polytech SC/Marco Ruiz - 50.0%
+Concordia FC/Ali Khan - 50.0%

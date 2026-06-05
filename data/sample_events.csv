@@ -1,0 +1,19 @@
+minute,team,player,etype,aux1,aux2
+3,Concordia FC,Ali Khan,PASS,true,
+4,Concordia FC,Ali Khan,SHOT,true,
+8,Concordia FC,Ali Khan,GOAL,Amir Syed,
+12,Polytech SC,Marco Ruiz,PASS,true,
+18,Polytech SC,Marco Ruiz,SHOT,false,
+22,Concordia FC,Amir Syed,PASS,true,
+27,Polytech SC,Luca Costa,FOUL,,
+29,Polytech SC,Luca Costa,CARD,YELLOW,
+33,Concordia FC,Amir Syed,GOAL,Ali Khan,
+41,Polytech SC,Marco Ruiz,PASS,false,
+46,Polytech SC,,SUB,Marco Ruiz,Diego Mena
+52,Polytech SC,Diego Mena,SHOT,true,
+57,Polytech SC,Diego Mena,GOAL,Marco Ruiz,
+65,Concordia FC,,SUB,Amir Syed,Hassan Noor
+71,Concordia FC,Hassan Noor,PASS,true,
+78,Concordia FC,Hassan Noor,SHOT,false,
+84,Polytech SC,Diego Mena,PASS,true,
+90,Concordia FC,Ali Khan,PASS,false,
